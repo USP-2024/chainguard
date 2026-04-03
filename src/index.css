@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --cg-bg-rgb: 11 16 32; /* #0b1020 */
+  --cg-panel-rgb: 19 26 46; /* #131a2e */
+  --cg-accent-rgb: 94 234 212; /* #5eead4 */
+  --cg-neon-rgb: 34 197 94; /* #22c55e */
+  --cg-grad1-rgb: 30 41 59; /* #1e293b */
+  --cg-grad2-rgb: 15 118 110; /* #0f766e */
+}
+
+/* Alternate dark palette (theme toggle) */
+html[data-cg-theme="violet"] {
+  --cg-bg-rgb: 12 10 28; /* #0c0a1c */
+  --cg-panel-rgb: 28 16 52; /* #1c1034 */
+  --cg-accent-rgb: 167 139 250; /* #a78bfa */
+  --cg-neon-rgb: 52 211 153; /* #34d399 */
+  --cg-grad1-rgb: 61 20 102; /* #3d1466 */
+  --cg-grad2-rgb: 16 185 129; /* #10b981 */
+}
+
+body {
+  @apply min-h-screen text-slate-100;
+  background-color: rgb(var(--cg-bg-rgb) / 1);
+  background-image:
+    radial-gradient(circle at 20% 10%, rgb(var(--cg-grad1-rgb) / 1) 0%, transparent 35%),
+    radial-gradient(circle at 80% 0%, rgb(var(--cg-grad2-rgb) / 1) 0%, transparent 30%);
+}
