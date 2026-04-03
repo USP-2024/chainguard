@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Temporary files
+temp/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables (IMPORTANT)
+.env
+
+# Database files
+*.db
+
+# IDE/editor
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
